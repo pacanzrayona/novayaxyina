@@ -1,21 +1,48 @@
-<main>
-    <h1>Shop Bananas</h1>
+<section class="shop">
+    <h1>Our Products</h1>
+    <p>Explore our selection of delicious bananas.</p>
 
     <div class="product-grid">
+
         {{#each products}}
+
         <article class="product-card">
+
             <a href="/product/{{id}}">
-                <img src="{{image}}" alt="{{alt}}" loading="lazy">
+                <picture>
+                    <source
+                        type="image/webp"
+                        srcset="/images/products/product-{{id}}-small.webp 250w,
+                                /images/products/product-{{id}}-large.webp 500w"
+                        sizes="(max-width: 600px) 90vw,
+                               (max-width: 900px) 45vw,
+                               30vw">
+
+                    <img src="{{image}}"
+                         alt="{{alt}}"
+                         loading="lazy">
+                </picture>
             </a>
 
             <h2>{{name}}</h2>
+
             <p>{{description}}</p>
-            <p>{{euro price}}</p>
+
+            <p class="product-price">
+                {{euro price}}
+            </p>
+
+            <a href="/product/{{id}}" class="button">
+                View Product
+            </a>
 
             <button type="button" data-add-to-cart="{{id}}">
-                Add to cart
+                Add to Cart
             </button>
+
         </article>
+
         {{/each}}
+
     </div>
-</main>
+</section>
