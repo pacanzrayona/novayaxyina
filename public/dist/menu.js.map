@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../js/menu.js"],
+  "sourcesContent": ["const menuToggle = document.getElementById('menu-toggle');\r\nconst navLinks = document.getElementById('nav-links');\r\n\r\nmenuToggle.addEventListener('click', () => {\r\n    const isOpen = navLinks.classList.toggle('show');\r\n\r\n    menuToggle.setAttribute('aria-expanded', isOpen);\r\n});"],
+  "mappings": "AAAA,MAAM,WAAa,SAAS,eAAe,aAAa,EAClD,SAAW,SAAS,eAAe,WAAW,EAEpD,WAAW,iBAAiB,QAAS,IAAM,CACvC,MAAMA,EAAS,SAAS,UAAU,OAAO,MAAM,EAE/C,WAAW,aAAa,gBAAiBA,CAAM,CACnD,CAAC",
+  "names": ["isOpen"]
+}
