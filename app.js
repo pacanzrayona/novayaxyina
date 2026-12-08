@@ -47,9 +47,13 @@ app.get('/', (req, res) => {
   // set active for navigation
   state={home:true}
   // set specifics for <head>
-  head={title: "Home - Week 1"}
+  head={title: "BANANA SHOP - Home"}
   // pass object to to render in "index"
-  res.render('index', {state, head});
+  res.render('index', {
+    state,
+    head,
+    products: products.slice(0, 3)
+});
   // send this to terminal where node app is running
   console.log('home')
 
@@ -120,6 +124,12 @@ app.get('/api/products', (req, res) => {
 // Start the server
 // this code will give an error if the port is already in use,
 //  for example if you have another terminal running the app
+app.get('/about', (req, res) => {
+    const state = { about: true };
+    const head = { title: 'About - Banana Shop' };
+
+    res.render('about', { state, head });
+});
 
 app.listen(PORT, (error) => {
   // error is only set if the server could not start
