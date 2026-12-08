@@ -192,3 +192,26 @@ updateCartCount();
 if (document.getElementById('cart-items')) {
   renderCart();
 }
+const checkoutForm = document.getElementById('checkout-form');
+
+if (checkoutForm) {
+    checkoutForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+
+        const message = document.getElementById('order-message');
+
+        if (getCart().length === 0) {
+            message.textContent = 'Your cart is empty.';
+            return;
+        }
+
+        clearCart();
+
+        checkoutForm.reset();
+
+        checkoutForm.style.display = 'none';
+
+        message.textContent =
+            'Thank you! Your demo order has been placed.';
+    });
+}
