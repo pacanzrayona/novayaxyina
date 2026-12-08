@@ -1,7 +1,62 @@
-<main>
-    <h1>Contact</h1>
-    <p>This is content on the contact page. 
-        This will be replaced with your own content when you create your contact page.
+<section class="contact-page">
 
-        </p>
-</main>
+    <h1>Contact Us</h1>
+    <p>Have a question? We would love to hear from you!</p>
+
+    <div class="contact-layout">
+
+        <div class="contact-content">
+
+            <div class="contact-information">
+                <h2>Contact Information</h2>
+                <p>Email: info@bananashop.example</p>
+                <p>Location: Sligo, Ireland</p>
+                <p>Opening Hours: Monday - Friday, 9am - 5pm</p>
+            </div>
+
+            <h2>Send Us a Message</h2>
+
+            <form id="contact-form" class="contact-form">
+
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name"
+                       class="form-control" required>
+
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email"
+                       class="form-control" required>
+
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message"
+                          class="form-control"
+                          rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+            <p id="contact-status" aria-live="polite"></p>
+
+        </div>
+
+        <div class="contact-mascot">
+            <img src="/images/minon.jpg" alt="Banana Mascot">
+            <h2>Banana Support!</h2>
+            <p>We are happy to help!</p>
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+    document.getElementById("contact-form")
+        .addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            document.getElementById("contact-status")
+                .textContent = "Demo completed. No message was sent.";
+
+            this.reset();
+        });
+</script>

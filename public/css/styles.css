@@ -553,3 +553,140 @@ select:focus-visible {
         padding: 15px;
     }
 }
+.contact-page {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: var(--white-color);
+    border-radius: 12px;
+}
+
+.contact-page h1 {
+    text-align: center;
+}
+
+.contact-information {
+    background-color: var(--background-color);
+    padding: var(--spacing);
+    margin: 25px 0;
+    border-radius: 10px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.contact-form button {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.contact-form button:hover {
+    background-color: #eac52b;
+}
+
+#contact-status {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    .contact-page {
+        padding: var(--spacing);
+        margin: 20px auto;
+    }
+}
+.contact-page {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: var(--white-color);
+    border-radius: 12px;
+}
+
+.contact-page > h1,
+.contact-page > p {
+    text-align: center;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.contact-information {
+    background-color: var(--background-color);
+    padding: var(--spacing);
+    margin: 25px 0;
+    border-radius: 10px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form button {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.contact-mascot {
+    text-align: center;
+}
+
+.contact-mascot img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+}
+
+.contact-mascot h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#contact-status {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-mascot {
+        order: -1;
+    }
+
+    .contact-mascot img {
+        max-width: 220px;
+    }
+
+    .contact-page {
+        padding: 20px;
+    }
+}
