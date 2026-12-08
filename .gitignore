@@ -1,2 +1,57 @@
 node_modules/
+# Banana Shop
 
+## Project Overview
+
+Banana Shop is a responsive e-commerce website for browsing and purchasing banana products.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- Express.js
+- Handlebars
+- JSON
+- Git and GitHub
+
+## Features
+
+- Home page with featured products
+- Product catalogue
+- Individual product pages
+- Shopping cart using localStorage
+- Checkout page
+- About and Contact pages
+- Responsive navigation
+- REST API for product data
+
+## Performance Optimisation
+
+- CSS and JavaScript minification using esbuild
+- Source maps
+- GZIP compression middleware
+- Browser caching
+- Deferred JavaScript loading
+
+## Lighthouse Results
+
+| Category | Score |
+|---|---:|
+| Performance | 98 |
+| Accessibility | 100 |
+| Best Practices | 96 |
+| SEO | 91 |
+
+## Installation
+
+1. Run `npm install`.
+2. Run `node app.js`.
+3. Open `http://localhost:3000` in your browser.
+
+## Author
+
+Oleksandr Babak
+
+ATU Sligo – Software Development

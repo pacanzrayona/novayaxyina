@@ -1,0 +1,33 @@
+<section class="auth-page">
+    <h1>Register</h1>
+    <p>Create your Banana Shop account.</p>
+
+    <form class="auth-form">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" required>
+
+        <label for="confirm-password">Confirm Password</label>
+        <input type="password" id="confirm-password" required>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <p>Already have an account?
+        <a href="/login">Login</a>
+    </p>
+</section>
+<script>
+    document.querySelector('.auth-form').addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        alert('Registration successful!');
+
+        window.location.href = '/login';
+    });
+</script>

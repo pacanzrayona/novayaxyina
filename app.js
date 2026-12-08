@@ -1,10 +1,14 @@
 // load express
+const compression = require('compression');
 const express = require('express');
+
 // load handlebars
 const exphbs = require('express-handlebars');
 
 // instantiate express
 const app = express();
+
+app.use(compression());
 
 const PORT = 3000;
 
@@ -39,7 +43,9 @@ app.set('views',  'views');
 
 // where to find static files - css, images, js
 
-app.use(express.static('public'));
+app.use(express.static('public', {
+    maxAge: '1d'
+}));
 
 // home page or home route
 app.get('/', (req, res) => {
@@ -129,6 +135,22 @@ app.get('/about', (req, res) => {
     const head = { title: 'About - Banana Shop' };
 
     res.render('about', { state, head });
+});
+
+// login route
+app.get('/login', (req, res) => {
+  const state = { login: true };
+  const head = { title: 'Login - Banana Shop' };
+
+  res.render('login', { state, head });
+});
+
+// register route
+app.get('/register', (req, res) => {
+  const state = { register: true };
+  const head = { title: 'Register - Banana Shop' };
+
+  res.render('register', { state, head });
 });
 
 app.listen(PORT, (error) => {
