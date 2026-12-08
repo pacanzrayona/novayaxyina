@@ -402,3 +402,70 @@ footer {
         font-size: 28px;
     }
 }
+.hero {
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(255, 220, 64, 0.95),
+            rgba(255, 220, 64, 0.1)
+        ),
+        url('/images/banner.jpg');
+
+    background-size: cover;
+    background-position: center;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    text-align: left;
+    padding: 60px;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-size: 70px;
+    font-weight: 900;
+}
+
+.hero-content .button {
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        min-height: 350px;
+        padding: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+}
