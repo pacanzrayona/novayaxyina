@@ -137,6 +137,22 @@ app.get('/about', (req, res) => {
     res.render('about', { state, head });
 });
 
+// login route
+app.get('/login', (req, res) => {
+  const state = { login: true };
+  const head = { title: 'Login - Banana Shop' };
+
+  res.render('login', { state, head });
+});
+
+// register route
+app.get('/register', (req, res) => {
+  const state = { register: true };
+  const head = { title: 'Register - Banana Shop' };
+
+  res.render('register', { state, head });
+});
+
 app.listen(PORT, (error) => {
   // error is only set if the server could not start
   if (error) {
